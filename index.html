@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produk | Aguilar</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index">
+<header>
+  <a class="logo" href="index.html">Aguilar</a>
+  <nav><a href="index.html">Produk</a><a href="cart.html">Keranjang (<span id="count">0</span>)</a><a href="checkout.html">Checkout</a><a href="checkout.html#pesanan">Pesanan</a></nav>
+</header>
+<main>
+<section class="hero"><div><h1>Melangkah lebih percaya diri.</h1><p>Sepatu, tas, dan aksesori Aguilar untuk menemani kuliah sampai akhir pekan.</p><a class="btn gold" href="#katalog">Belanja sekarang</a></div><img alt="Sepatu putih dan tas merah di atas rumput" src="https://images.unsplash.com/photo-1784323921011-2379eafda3c2?auto=format&fit=crop&w=1200&q=80"></section>
+<h2>Belanja per kategori</h2><div class="tiles"><button class="tile" onclick="pilihKategori('Sepatu')"><img alt="" src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=600&q=80"><span>Sepatu</span></button><button class="tile" onclick="pilihKategori('Tas')"><img alt="" src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80"><span>Tas</span></button><button class="tile" onclick="pilihKategori('Aksesori')"><img alt="" src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=600&q=80"><span>Aksesori</span></button></div>
+<ol class="alur"><li><b>Pilih</b>warna dan ukuran favorit</li><li><b>Bayar</b>unggah bukti dalam 24 jam</li><li><b>Pantau</b>status pesanan Anda</li></ol>
+<h2>Koleksi pilihan</h2>
+<section><div class="filter" id="filter"></div><div class="grid" id="katalog"></div></section>
+</main>
+<p id="toast" role="status"></p>
+<footer>Aguilar: sepatu, tas, dan aksesori. Simulasi front-end tugas E-Business System.</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
